@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jungl3Emu - Emulator Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Jungl3Emu</h1>
+            <p class="subtitle">Your Unified Emulator & Game Launcher</p>
+        </header>
+
+        <div class="setup-section">
+            <div class="folder-selector">
+                <h2>📁 Select Folders</h2>
+                <div class="folder-group">
+                    <div class="folder-item">
+                        <label>Emulators Folder:</label>
+                        <div class="folder-input-group">
+                            <input type="text" id="emulatorsPath" placeholder="No folder selected" readonly>
+                            <button id="selectEmulatorsBtn" class="btn btn-primary">Browse</button>
+                        </div>
+                    </div>
+                    <div class="folder-item">
+                        <label>Games Folder:</label>
+                        <div class="folder-input-group">
+                            <input type="text" id="gamesPath" placeholder="No folder selected" readonly>
+                            <button id="selectGamesBtn" class="btn btn-primary">Browse</button>
+                        </div>
+                    </div>
+                </div>
+                <button id="loadBtn" class="btn btn-success">Load Emulators & Games</button>
+            </div>
+        </div>
+
+        <div class="content-section" id="contentSection" style="display: none;">
+            <div class="grid-container">
+                <div class="panel">
+                    <h2>🕹️ Emulators</h2>
+                    <div id="emulatorsList" class="list-container"></div>
+                </div>
+                
+                <div class="panel">
+                    <h2>🎯 Games</h2>
+                    <div id="gamesList" class="list-container"></div>
+                </div>
+            </div>
+
+            <div class="launch-section">
+                <h2>🚀 Launch Game</h2>
+                <div class="launch-controls">
+                    <select id="emulatorSelect" class="select-input">
+                        <option value="">Select an emulator...</option>
+                    </select>
+                    <select id="gameSelect" class="select-input">
+                        <option value="">Select a game...</option>
+                    </select>
+                    <button id="launchBtn" class="btn btn-launch">Launch Game</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
+

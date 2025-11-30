@@ -1,0 +1,21 @@
+{
+  "name": "jungl3emu",
+  "version": "1.0.0",
+  "description": "A unified emulator and game launcher application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": [
+    "emulator",
+    "games",
+    "launcher"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
+
