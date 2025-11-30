@@ -9,23 +9,23 @@
 <body>
     <div class="container">
         <header>
-            <h1>🎮 Jungl3Emu</h1>
-            <p class="subtitle">Your Unified Emulator & Game Launcher</p>
+            <h1>🎮 JUNGL3EMU</h1>
+            <p class="subtitle">Unified Emulator & Game Launcher</p>
         </header>
 
         <div class="setup-section">
-            <div class="folder-selector">
+            <div class="channel-box">
                 <h2>📁 Select Folders</h2>
                 <div class="folder-group">
                     <div class="folder-item">
-                        <label>Emulators Folder:</label>
+                        <label for="emulatorsPath">Emulators Folder:</label>
                         <div class="folder-input-group">
                             <input type="text" id="emulatorsPath" placeholder="No folder selected" readonly>
                             <button id="selectEmulatorsBtn" class="btn btn-primary">Browse</button>
                         </div>
                     </div>
                     <div class="folder-item">
-                        <label>Games Folder:</label>
+                        <label for="gamesPath">Games Folder:</label>
                         <div class="folder-input-group">
                             <input type="text" id="gamesPath" placeholder="No folder selected" readonly>
                             <button id="selectGamesBtn" class="btn btn-primary">Browse</button>
@@ -67,4 +67,3 @@
     <script src="renderer.js"></script>
 </body>
 </html>
-
